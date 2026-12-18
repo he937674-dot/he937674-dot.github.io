@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一个个人网站</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      background: #f3f6fb;
+      color: #263247;
+    }
+
+    header {
+      padding: 65px 20px;
+      text-align: center;
+      background: #2459a6;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 35px auto;
+      padding: 0 18px;
+    }
+
+    section {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px #243b5310;
+    }
+
+    h2 { color: #2459a6; }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: #718096;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>欢迎来到我的个人网站</h1>
+    <p>这是我创建的第一个网站</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>关于本站</h2>
+      <p>你好！这是我的个人网站。</p>
+      <p>我正在学习 Linux、域名、DNS 和服务器管理。</p>
+    </section>
+
+    <section>
+      <h2>学习目标</h2>
+      <p>01. 学习 HTML 和网页制作</p>
+      <p>02. 理解域名与 DNS</p>
+      <p>03. 学习 Linux 和服务器管理</p>
+    </section>
+
+    <section>
+      <h2>网站运行状态</h2>
+      <p id="clock">正在获取时间...</p>
+    </section>
+  </main>
+
+  <footer>
+    我的第一个 GitHub Pages 网站
+  </footer>
+
+  <script>
+    function updateClock() {
+      document.getElementById("clock").textContent =
+        "当前时间：" + new Date().toLocaleString("zh-CN");
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>
